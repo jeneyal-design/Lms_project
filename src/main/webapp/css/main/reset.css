@@ -1,0 +1,72 @@
+@charset "utf-8";
+
+* {-webkit-tap-highlight-color:rgba(255,255,255,0); /*선택영역 테두리 삭제*/
+	-webkit-text-size-adjust: none; /*모바일상 폰트 사이즈 강제변경 금지*/
+/*	-webkit-font-smoothing: antialiased; text그림자 효과*/
+  }
+
+@font-face {
+  font-family: 'NanumSquare';
+  font-style: normal;
+  font-weight: 400;
+  src: url(./NanumSquareR.eot);
+  src: local('NanumSquare Regular'),
+       local('NanumSquareR'),
+       url(./font/NanumSquareR.eot?#iefix) format('embedded-opentype'),
+       url(./font/NanumSquareR.woff2) format('woff2'),
+       url(./font/NanumSquareR.woff) format('woff'),
+       url(./font/NanumSquareR.ttf) format('truetype');
+}
+
+@font-face {
+  font-family: 'NanumSquare';
+  font-weight: bold;
+  font-weight: 800;
+  src: url(./font/NanumSquareB.eot);
+  src: url(./font/NanumSquareB.eot?#iefix) format('embedded-opentype'),
+       url(./font/NanumSquareB.woff2) format('woff2'),
+       url(./font/NanumSquareB.woff) format('woff'),
+       url(./font/NanumSquareB.ttf) format('truetype');
+}
+
+html,body{width:100%;height:100%;font-family:"NanumSquare", sans-serif;font-size:1em;color:#000;line-height:1.125em;}
+body,div,dl,dt,dd,ul,ol,li,h1,h2,h3,h4,h5,h6,pre,form,fieldset,input,textarea,p,blockquote,table,th,td{margin:0;padding:0}
+table,img{border-collapse:collapse;border-spacing:0;}
+fieldset,img{border:none;}
+address,caption,cite,code,em,th{font-style:normal;font-weight:normal;}
+ol,ul{list-style:none;}
+caption,th{text-align:left;}
+h1,h2,h3,h4,h5,h6{font-size:100%;font-weight:normal;}
+q:before,q:after{content:"";}
+abbr,acronym{border:0;}
+img,li,dt,dd,input,select{vertical-align:middle;}
+hr{display:none}
+a{text-decoration:none;color:#000;}
+a:hover{text-decoration:none}
+label,button{cursor:pointer}
+#skipnavi,.hidden,legend{position:absolute;left:0;top:0;width:0;height:0;font-size:0;line-height:0;text-indent:-9999px;overflow:hidden;visibility:hidden;}
+button{padding: 0;margin: 0;background: none;border: none;vertical-align: middle;}
+/* For Print */
+@media print{#header,.snb,.quick_menu{display:none}}
+
+/*html5*/
+header, hgroup, nav, menu, section, article, aside, figcaption, figure, details, footer {display:block}
+address{font-style:normal} 
+
+/*hide*/
+hr, legend, caption, .blind {position:absolute;left:-5000px;top:0;overflow:hidden;line-height:0.1%;font-size:0.1%;width:0.1%;height:0.1%}
+.ir {display:block;overflow:hidden;width:0;height:0;font-size:9px;}
+.hide{position:absolute;left:-9999px;width:0;height:0;font-size:0;overflow:hidden;}
+
+/*웹접근성 키보드 포커스 테두리*/
+a:focus{outline: dashed 3px #0088ff; z-index: 1000;}
+a:focus:not(:focus-visible) {outline: none;}
+
+button:focus {outline: dashed 3px #0088ff; z-index: 1000;}
+button:focus:not(:focus-visible) {outline: none;}
+
+input:focus {outline: dashed 3px #0088ff; z-index: 1000;}
+input:focus:not(:focus-visible) {outline: none;}
+
+li:focus {outline: dashed 3px #0088ff; z-index: 1000;}
+li:focus:not(:focus-visible) {outline: none;}

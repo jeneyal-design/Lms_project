@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans 
+	xmlns="http://www.springframework.org/schema/beans" 
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:util="http://www.springframework.org/schema/util" 
+	xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans-4.0.xsd 
+	 						http://www.springframework.org/schema/util http://www.springframework.org/schema/util/spring-util-4.0.xsd">
+
+	<bean id="egov.propertyConfigurer" class="org.springframework.beans.factory.config.PropertyPlaceholderConfigurer">
+        <property name="locations">
+            <list>
+                <value>classpath:/egovframework/egovProps/globals.properties</value>
+                <!-- <value>file:/product/jeus/egovProps/globals.properties</value> -->
+            </list>
+        </property>
+    </bean>
+	
+	<!-- DataSource -->
+	<alias name="dataSource" alias="egov.dataSource" />
+
+	<!-- MariaDB -->
+	<beans profile="maria">
+	<bean id="dataSource" class="org.apache.commons.dbcp2.BasicDataSource" destroy-method="close">
+		<property name="driverClassName" value="${Globals.maria.DriverClassName}"/>
+		<property name="url" value="${Globals.maria.Url}" />
+		<property name="username" value="${Globals.maria.UserName}"/>
+		<!--<property name="password" value="#{egovEnvCryptoService.getPassword()}"/>-->
+		<property name="password" value="${Globals.maria.Password}"/>
+		<property name="validationQuery" value="select 1 from dual" />
+		<property name="testWhileIdle" value="true" />
+		<property name="timeBetweenEvictionRunsMillis" value="60000" />
+	</bean>
+	</beans>
+
+</beans>

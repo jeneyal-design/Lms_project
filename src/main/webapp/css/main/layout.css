@@ -1,0 +1,255 @@
+/* common */
+.skipNavi{position:absolute;top:-500px;}
+.skipNavi:focus{width:100%;background-color:#eee;border:1px solid #113355;display:block;font-size:100%;font-weight:bold;height:24px;padding:3px;text-align:center;text-decoration:none;top:0;z-index:999;}
+#wrap{width:100%;min-width:320px;position:relative;overflow:hidden;}
+.text_center{text-align:center;}
+.text_left{text-align:left;}
+.text_red{color:#ff0000;}
+
+/* header */
+#header{width:100%;position:relative;border-bottom:1px solid #00377e;}
+.header_wrap{width:100%;max-width:1000px;height:70px;margin:0 auto;position:relative;}
+h1{padding-top:10px;}
+
+/* footer */
+#footer{width:100%;background:#676767;}
+.footer_wrap{width:100%;max-width:1000px;margin:0 auto;padding:20px 0 30px;}
+.footer_wrap li{display:inline-block;margin-right:4%;}
+.footer_wrap li.fooer_pc_ver{display:none;}
+.footer_menu a{color:#fff;font-size:0.938em;letter-spacing:-1px;}
+address{color:#fff;font-size:0.813em;padding-left:125px;background:url('/images/common/logo_footer.png') 0 center no-repeat;margin-top:30px;}
+
+/* title */
+.title_wrap{width:100%;height:260px;background:url('/images/main/title_img.jpg') center 0 no-repeat;display:table;text-align:center;color:#fff;font-size:3.125em;font-weight:bold;line-height:1em;}
+.title_wrap h2{display:table-cell;vertical-align:middle;}
+
+/* container */
+#container{width:100%;max-width:1000px;margin:30px auto 40px;position:relative;}
+#container:after{content:"";display:block;clear:both;}
+
+/* 온라인학습 */
+.tab_wrap .tab_menu_btn{width:100%;margin-bottom:30px;}
+.tab_wrap .tab_menu_btn:after{content:"";display:block;clear:both;}
+.tab_wrap .tab_menu_btn li{float:left;height:60px;font-size:1.375em;font-weight:bold;margin-left:1%;}
+.tab_wrap .tab_menu_btn li.first{margin-left:0;}
+.tab_wrap .tab_menu_btn li{width:49.5%;float:left;text-align:center;display:table;}
+/*
+.tab_wrap .tab_menu_btn li a{display:block;display:table-cell;vertical-align:middle;border:2px solid #bebebe;color:#7a7a7a;}
+.tab_wrap .tab_menu_btn li.ui-tabs-active a{color:#00377e;border:2px solid #00377e;}
+*/
+
+/* 웹접근성 배경색 및 패턴 추가 */
+.tab_wrap .tab_menu_btn li a{display:block;display:table-cell;vertical-align:middle;border:2px solid #000000;color:#000000;}
+.tab_wrap .tab_menu_btn li.ui-tabs-active a{
+	color: #000000;
+    border: 2px solid #000000;
+    background-color: #bbbbbb;
+    background-image: linear-gradient(white 2px, transparent 2px), linear-gradient(90deg, #c9c9c9 2px, transparent 2px), linear-gradient(rgba(255, 255, 255, .3) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, .3) 1px, transparent 1px);
+    background-size: 100px 100px, 100px 100px, 20px 20px, 20px 20px;
+    background-position: -2px -2px, -2px -2px, -1px -1px, -1px -1px;
+}
+
+.tab_style{border:1px solid #bbc3c6;color:#414141;font-size:1.03em;}
+.con_wrap{position:relative;}
+
+/*
+	.tab_tit{background:url('../images/main/tab_off.png') 98% center no-repeat, url('../images/main/title_icon.png') 0 center no-repeat, url('../images/main/title_bar.png') center center no-repeat;padding:15px 0;border-bottom:1px solid #bbc3c6;cursor:pointer;}
+	.tab_tit.on{background:url('../images/main/tab_on.png') 98% center no-repeat, url('../images/main/title_icon.png') 0 center no-repeat, url('../images/main/title_bar.png') center center no-repeat;}
+*/
+
+.tab_img{	
+    position: absolute; top: 30px; right: 2%;
+}
+.tab_tit{background:url('/images/main/title_icon.png') 0 center no-repeat, url('/images/main/title_bar.png') center center no-repeat;padding:15px 0;border-bottom:1px solid #bbc3c6;}
+.tab_tit.on{background:url('/images/main/title_icon.png') 0 center no-repeat, url('/images/main/title_bar.png') center center no-repeat;}
+.tab_tit:after{content:"";display:block;clear:both;}
+.con_wrap .left{float:left;width:47%;padding:15px 0 15px 30px;}
+.con_wrap .right{float:right;width:48%;padding:15px 0;}
+.tab_tit .left span{font-weight:bold;}
+.tab_con{display:none;background:#f2f2f2;border-bottom:1px solid #bbc3c6;padding:3% 0;}
+.tab_con:after{content:"";display:block;clear:both;}
+.tab_con li{width:75%;padding-left:85px;margin-bottom:20px;position:relative;}
+.tab_con li:last-child{margin-bottom:0;}
+.tab_con li span{position:absolute;top:0;left:0;}
+.con_tit{display:inline-block;font-weight:bold;padding-right:10px;}
+.btn{font-size:0.875em;color:#fff;text-align:center;min-width:75px;padding:8px 15px;background:#3181e9;position:absolute;top:22px;right:8%;}
+.btn.top{position:absolute;top:5px;}
+.btn.bottom{position:absolute;top:40px;}
+.btn.blue{background:#00377e;}
+.btn.gray{background:#585858;}
+.btn.gray02{background:#b2b2b2;}
+.btn2{font-size:0.875em;color:#fff;text-align:center;min-width:75px;padding:8px 15px;background:#3181e9;top:22px;right:8%;}
+.btn2.bottom{position:absolute;top:40px;}
+.btn2.blue{background:#00377e;}
+.btn2.gray{background:#585858;}
+.btn2.gray02{background:#b2b2b2;}
+
+/* 레이어 팝업 */
+.popup_wrap{display:none;width:95%;max-width:450px;padding:15px;margin-top:-105px;margin-left:-225px;background:#3181e9;box-shadow:2px 2px 10px #888;position:absolute;top:0%;left:50%;z-index:9;}
+.popup_tit{font-size:1.25em;color:#fff;font-weight:bold;padding-bottom:10px;position:relative;}
+.popup_con{background:#fff;line-height:1.25em;padding:30px;}
+.popup_btn_wrap{margin-top:20px;text-align:center;}
+.popup_btn02{display:inline-block;font-size:0.875em;color:#fff;background:#00377e;padding:8px 20px;margin-right:10px;}
+.close_btn{cursor:pointer;position:absolute;top:0;right:0;}
+
+/* 윈도우 팝업 */
+.popup_bg{background:#3181e9;}
+.popup_wrap02{min-width:320px;padding:2%;color:#414141;}
+.popup_tit02{font-size:1.375em;color:#fff;font-weight:bold;padding-bottom:15px;position:relative;}
+.popup_con02{line-height:1.25em;padding:30px;background:#fff url('/images/main/title_icon.png') 0 30px no-repeat;}
+.popup_tit03{font-size:1.75em;color:#00377e;margin-bottom:20px;}
+.popup_top{margin-bottom:30px;position:relative;}
+.popup_top:after{content:"";display:block;clear:both;} 
+.popup_top .left{float:left;width:80%;}
+.popup_top .right{display:block;position:absolute;top:0;right:0;width:18%;height:100%;background:#00377e;overflow:hidden;vertical-align:middle;font-size:0;}
+.popup_top .right img{display:none;}
+.start_btn{display:block;height: inherit;background:url('/images/main/start_btn.png') center center no-repeat;background-size:50%;}
+.popup_btn03{display:inline-block;font-size:0.875em;color:#fff;background:#00377e;padding:8px 10px;}
+
+.graph_wrap{position:relative;width:85%;height:11px;background:#bbc3c6;display:inline-block;margin-right:10px;}
+.graph_wrap span{display:block;height:11px;background:#6fd8ff;position:absolute;top:0;left:0;}
+
+/* 테이블01 */
+.table_style{width:100%;table-layout:fixed;word-wrap:break-word;margin-top:20px;}
+.table_style th{padding:3% 2%;background:#f2f2f2;border-left:1px solid #bbc3c6;border-right:1px solid #bbc3c6;border-bottom:1px solid #bbc3c6;font-weight:bold;text-align:center;}
+.table_style td{padding:3% 2%;border-right:1px solid #bbc3c6;border-bottom:1px solid #bbc3c6;}
+.table_style th.line, .table_style td.line{border-top:1px solid #bbc3c6;}
+.table_style input{width:96%;padding:2%;border:1px solid #bbc3c6;}
+.table_style select.date01{width:62px;padding:2%;border:1px solid #bbc3c6;}
+.table_style select.date02{padding:2%;border:1px solid #bbc3c6;}
+.text_mg{;margin:0 5px;}
+.text_mg02{margin-left:5px;}
+
+/* 테이블02 */
+.table_style02{width:100%;table-layout:fixed;word-wrap:break-word;letter-spacing:-1px;}
+.table_style02 th{padding:15px 1%;background:url('/images/main/table_bar.png') right center no-repeat;border-left:1px solid #bbc3c6;border-bottom:1px solid #bbc3c6;font-weight:bold;text-align:center;}
+.table_style02 td{padding:15px 1%;border-right:1px solid #bbc3c6;border-bottom:1px solid #bbc3c6;}
+.table_style02 th.line, .table_style02 td.line{border-top:1px solid #bbc3c6;}
+
+/* 테이블03 */
+.table_style03{width:100%;table-layout:fixed;word-wrap:break-word;margin-top:20px;text-align:center;}
+.table_style03 th{padding:15px 4px;background:#f2f2f2;border-top:1px solid #bbc3c6;border-bottom:1px solid #bbc3c6;font-weight:bold;text-align:center;}
+.table_style03 td{padding:15px 4px;border-bottom:1px solid #bbc3c6;}
+.table_style03 th:first-child, .table_style03 td:first-child{border-left:1px solid #bbc3c6;}
+.table_style03 th:last-child, .table_style03 td:last-child{border-right:1px solid #bbc3c6;}
+.table_style03 .popup_btn02{margin-right:0;}
+.table_style03 .size02{font-size:0.875em;}
+
+
+
+/* 인증 */
+.certification{}
+.certification ul li {float:left; width:50%; text-align:center}
+.certification01 a{background:#004492 url(/images/common/cicon01.png)no-repeat center 60px; width:250px; height:150px; display:inline-block; color:#fff; font-size:30px; border-radius:10px; text-align:center; line-height:35px; padding-top:150px;}
+/*
+.certification02 a{background:#8ec21f url(/images/common/cicon02.png)no-repeat center 60px; width:250px; height:150px; display:inline-block; color:#fff; font-size:30px; border-radius:10px; text-align:center; line-height:35px; padding-top:150px;}
+*/
+
+/* 웹접근성 배경색 변경 */
+.certification02 a{background:#485F18 url(/images/common/cicon02.png)no-repeat center 60px; width:250px; height:150px; display:inline-block; color:#fff; font-size:30px; border-radius:10px; text-align:center; line-height:35px; padding-top:150px;}
+
+
+/* 웹접근성로고 pc에서는 모바일용 안보이게 */
+.webLogoM {overflow: hidden; width: 0; height: 0; display: block;}
+
+
+@media screen and (max-width:680px) {
+
+/* 웹접근성로고 */	
+.pc_ver {overflow: hidden; width: 0; height: 0; display: block;}
+.webLogoM {display: block; width: 16%; float: right; height: auto; overflow: visible;}
+
+#wrap{font-size:0.875em;}
+
+/* footer */
+.footer_wrap{width:96%;padding:20px 2% 30px;}
+.footer_wrap li.m_hidden{display:none;}
+.footer_wrap li.fooer_pc_ver{display:inline-block;}
+address{background:none;padding-left:0;}
+
+/* container */
+#container{width:96%;padding:0 2%;margin:15px auto 40px;}
+
+/* 온라인학습 */
+.tab_tit{background:url('/images/main/tab_off.png') 98% center no-repeat, url('/images/main/title_icon.png') 0 15px no-repeat;padding:0;}
+.tab_tit.on{background:url('/images/main/tab_on.png') 98% center no-repeat, url('/images/main/title_icon.png') 0 15px no-repeat;}
+.tab_tit .left{width:55%;padding: 15px 0 0 30px;text-overflow:ellipsis;overflow:hidden;white-space:nowrap;word-break:break-all;}
+.tab_tit .right{float:left;width:55%;padding:10px 0 17px 30px;text-overflow:ellipsis;overflow:hidden;white-space:nowrap;word-break:break-all;}
+.btn{position:absolute;right:10%;}
+.tab_con .left{width:80%;}
+.tab_con .right{width:80%;float:left;padding: 15px 0 15px 30px;}
+}
+
+/* 설문 */
+#con{width:90%; margin:0 auto;overflow:hidden}
+.title02{background:url(/common/img/title_line.png) center bottom repeat-x; width:100%; display:inline-block; padding: 0 0 20px 10px;}
+.title02 h1{font-size:18px}
+.concon{width:100%; margin:20px 0}
+.box04 {border: 1px solid #ddd; margin: 20px auto;  text-align: left;    width: 95%;  display:inline-block; padding:2% 2%; border-radius:5px;}
+.box04 p{font-size:15px; font-weight:bold; padding:10px 0;  border-bottom:1px dashed #d1d1d1; margin-bottom:10px}
+.box04 p span{color:#457ec1}
+.box04 ul li{padding:5px 10px}
+.center_btn_area{padding:30px 0; text-align:center}
+a.btn_Bblue{background:#5983bd;border-radius:3px;color: #fff; font-size:16px; padding: 10px 30px; font-weight:bold; margin:0 10px}
+
+
+@media screen and (max-width:480px) {
+
+/* 웹접근성로고 */
+.pc_ver {overflow: hidden; width: 0; height: 0; display: block;}
+.webLogoM {display: block; width: 16%; float: right; height: auto; overflow: visible;}
+	
+/* 온라인학습 */
+.tab_wrap .tab_menu_btn li{width:100%;margin-left:0;}
+.tab_tit{padding-bottom:50px;}
+.tab_tit .left, .tab_tit .right{width:85%;}
+.con_wrap .right{padding:10px 0 10px 30px;}
+.btn{width:80px;position:absolute;top:75px;left:30px;}
+.btn.top{position:absolute;top:75px;}
+.btn.bottom{position:absolute;top:75px;left:145px;}
+
+/* 레이어 팝업 */
+.popup_wrap{width:85%;position:absolute;top:0;left:0;margin-left:0;}
+.popup_wrap02{font-size:0.813em;}
+.popup_con02{padding:20px 10px 10px;}
+.m_size01{width:15% !important;}
+.m_size02{width:20% !important;}
+.m_size99{width:45% !important;}
+
+.popup_top .left{width:100%;}
+.popup_top .right{float:left;position:relative;width:100%;font-size:1em;}
+.start_btn{font-size:1.25em;color:#fff;font-weight:bold;text-align:center;background:none;padding:10px;}
+.popup_top .right img{display:inline-block;height:25px;margin-right:10px;}
+
+/* 모바일용 */
+.m_none{display:none;}
+.m_text{display:block;}
+
+/* 인증 */
+.certification ul li {float:none; width:182px; text-align:center}
+.certification01 a{background:#004492 url(/images/common/cicon01.png)no-repeat 96px 40px; width:100%; height:108px; display:inline-block; color:#fff; font-size:30px; border-radius:10px; text-align:left; line-height:35px; padding-top:37px; padding-left: 98%;}
+.certification02 a{background:#8ec21f url(/images/common/cicon02.png)no-repeat 96px 40px; width:100%; height:108px; display:inline-block; color:#fff; font-size:30px; border-radius:10px; text-align:left; line-height:35px; padding-top:37px; margin-top:20px; padding-left: 98%;}
+
+}
+
+/* 웹접근성 로고 */
+.webLogo {width: 24%; float: right;}
+.webLogoImg {width: 50%; padding-top: 10%;}
+.webLogoM {width: 16% float: right;}
+.webLogoImgM {width: 90% padding-top: 15%;}
+
+/*웹접근성 키보드 포커스 테두리*/
+a:focus{outline: dashed 3px #0088ff; z-index: 1000;}
+a:focus:not(:focus-visible) {outline: none;}
+
+button:focus {outline: dashed 3px #0088ff; z-index: 1000;}
+button:focus:not(:focus-visible) {outline: none;}
+
+input:focus {outline: dashed 3px #0088ff; z-index: 1000;}
+input:focus:not(:focus-visible) {outline: none;}
+
+li:focus {outline: dashed 3px #0088ff; z-index: 1000;}
+li:focus:not(:focus-visible) {outline: none;}
+
+select:focus {outline: dashed 3px #0088ff; z-index: 1000;}
+select:focus:not(:focus-visible) {outline: none;}
